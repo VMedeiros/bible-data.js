@@ -1,11 +1,23 @@
 {
   "name": "bible-data.js",
   "version": "1.0.0",
-  "description": "Bible data in JSON format for multiple translations",
+  "description": "Bible data in JSON format — 7 translations across 4 languages (PT, EN, ES, AR) with 66 books each",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/VMedeiros/bible-data.js"
   },
-  "keywords": ["bible", "json", "translations"]
+  "keywords": [
+    "bible",
+    "biblia",
+    "json",
+    "translations",
+    "kjv",
+    "nvi",
+    "reina-valera",
+    "almeida",
+    "scripture",
+    "old-testament",
+    "new-testament"
+  ]
 }
