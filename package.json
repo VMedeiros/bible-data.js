@@ -1,0 +1,11 @@
+{
+  "name": "bible-data.js",
+  "version": "1.0.0",
+  "description": "Bible data in JSON format for multiple translations",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VMedeiros/bible-data.js"
+  },
+  "keywords": ["bible", "json", "translations"]
+}
